@@ -35,6 +35,20 @@
 #include <windows.h>
 #endif
 #include "arxHeaders.h"
+
+#define NRX_USE_QT
+#ifdef NRX_USE_QT
+#include <QHBoxLayout>
+#include <QKeyEvent>
+#include <QLabel>
+#include <QLineEdit>
+#include <QMessageBox>
+#include <QPushButton>
+#include <QVBoxLayout>
+#include <QWidget>
+#include <QWindow>
+#endif
+
 #ifndef HELLONRX_MODULE
 #define HELLONRX_MODULE
 #endif
